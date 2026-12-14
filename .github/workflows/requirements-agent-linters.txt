@@ -1,2 +1,2 @@
-lintlang==0.8.2
+lintlang==0.10.0
 pyyaml==6.0.3
